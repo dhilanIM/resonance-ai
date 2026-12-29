@@ -1,0 +1,15 @@
+.agents/
+.codex/
+.env
+.env.*
+.databricks/
+.databrickscfg
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+resonance_app/settings.json
+imports/*.py
+career/
+*.zip

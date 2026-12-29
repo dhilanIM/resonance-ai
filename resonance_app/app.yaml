@@ -1,0 +1,4 @@
+command: ["gunicorn", "--threads", "4", "--timeout", "240", "app:app"]
+health_check:
+  path: /health
+  timeout_seconds: 120
